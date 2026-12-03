@@ -1,12 +1,12 @@
 {
-  "date": "20261202",
-  "isoDate": "2026-12-02",
-  "index": 88,
+  "date": "20261203",
+  "isoDate": "2026-12-03",
+  "index": 24,
   "total": 169,
   "poem": {
-    "id": "song-sushi-002",
-    "title": "念奴娇·赤壁怀古",
-    "dynasty": "宋",
-    "author": "苏轼"
+    "id": "tang-dufu-010",
+    "title": "登岳阳楼",
+    "dynasty": "唐",
+    "author": "杜甫"
   }
 }
