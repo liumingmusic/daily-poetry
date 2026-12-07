@@ -1,12 +1,12 @@
 {
-  "date": "20261206",
-  "isoDate": "2026-12-06",
-  "index": 73,
+  "date": "20261207",
+  "isoDate": "2026-12-07",
+  "index": 123,
   "total": 169,
   "poem": {
-    "id": "tang-wanghan-001",
-    "title": "凉州词",
-    "dynasty": "唐",
-    "author": "王翰"
+    "id": "shijing-001",
+    "title": "关雎",
+    "dynasty": "诗经",
+    "author": "诗经"
   }
 }
