@@ -1,12 +1,12 @@
 {
-  "date": "20261207",
-  "isoDate": "2026-12-07",
-  "index": 123,
+  "date": "20261208",
+  "isoDate": "2026-12-08",
+  "index": 2,
   "total": 169,
   "poem": {
-    "id": "shijing-001",
-    "title": "关雎",
-    "dynasty": "诗经",
-    "author": "诗经"
+    "id": "tang-libai-003",
+    "title": "望庐山瀑布",
+    "dynasty": "唐",
+    "author": "李白"
   }
 }
