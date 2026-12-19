@@ -1,12 +1,12 @@
 {
-  "date": "20261218",
-  "isoDate": "2026-12-18",
-  "index": 151,
+  "date": "20261219",
+  "isoDate": "2026-12-19",
+  "index": 123,
   "total": 169,
   "poem": {
-    "id": "prose-guiqulai",
-    "title": "归去来兮辞",
-    "dynasty": "其他",
-    "author": "陶渊明"
+    "id": "shijing-001",
+    "title": "关雎",
+    "dynasty": "诗经",
+    "author": "诗经"
   }
 }
